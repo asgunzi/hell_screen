@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "O Quadro do Inferno"
+  navbar:
+    background: "#112240"
+    foreground: "#e8f0fe"
+
+    left:
+      - href: index.qmd
+        text: Home
+      - 1.qmd
+      - 2.qmd
+      - 3.qmd
+      - 4.qmd
+      - 5.qmd
+      - 6.qmd
+      - 7.qmd
+      - 8.qmd
+      - 9.qmd
+      - 10.qmd
+      - 11.qmd
+      - 12.qmd
+      - 13.qmd
+      - 14.qmd
+      - 15.qmd
+      - 16.qmd
+      - 17.qmd
+      - 18.qmd
+      - 19.qmd
+      - 20.qmd
+      - sobre.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    highlight-style: github-dark
+
+
+
