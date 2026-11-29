@@ -4,7 +4,7 @@ project:
 
 website:
   title: "O Quadro do Inferno"
-  favicon: images/favicon_arc.png
+  favicon: images/favicon.ico
   sidebar:
     style: "floating"
     background: "#112240"
